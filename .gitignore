@@ -1,0 +1,6 @@
+# Build/share bundles
+*.zip
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
